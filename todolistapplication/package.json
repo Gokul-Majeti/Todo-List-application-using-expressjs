@@ -1,0 +1,25 @@
+{
+  "name": "todolistapplication",
+  "version": "1.0.0",
+  "description": "todo list application using expressjs",
+  "homepage": "https://github.com/Gokul-Majeti/Todo-List-application-using-expressjs#readme",
+  "bugs": {
+    "url": "https://github.com/Gokul-Majeti/Todo-List-application-using-expressjs/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gokul-Majeti/Todo-List-application-using-expressjs.git"
+  },
+  "license": "ISC",
+  "author": "gokul",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start" : "node index.js",
+    "dev" : "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14"
+  }
+}
